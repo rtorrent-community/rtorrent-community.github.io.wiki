@@ -3,10 +3,11 @@
 The [unofficial help & support channel for rTorrent](irc://irc.freenode.net/rtorrent) ([webchat](https://webchat.freenode.net/?channels=%23%23rtorrent)) can be found on the [freenode.net IRC network](http://freenode.net/).
 
 
-## Most Useful Pages
+## Most Useful Pages & Web Links
 
  * [[RtorrentTroubleShooting]], including **[How to ask questions!](RtorrentTroubleShooting#report)**
  * [[ConfigurationCookbook]] and [[RtorrentCommonTasks]]
+ * Arch Linux [rTorrent wiki page](https://wiki.archlinux.org/index.php/RTorrent)
  * Also see the sidebar
 
 
