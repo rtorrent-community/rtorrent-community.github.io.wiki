@@ -1,5 +1,3 @@
-# pyroscope
-
 Project lead of PyroScope, and admin of this wiki.
 
 
