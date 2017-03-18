@@ -3,6 +3,9 @@
 :busts_in_silhouette: | This wiki is editable by any GitHub user, and thus the often-expressed wish for a complete and current reference depends on *YOU*. See [Mastering Wikis](https://guides.github.com/features/wikis/) and [Mastering Markdown](https://guides.github.com/features/mastering-markdown/), it's *NOT* :rocket: science. :wink:
 ---: | :---
 
+:books: | The [rTorrent Handbook](https://github.com/rtorrent-community/rtorrent-docs#rtorrent-docs) documentation project takes input from the wiki and puts it into a more formal, cross-referenced handbook. You are very welcome to contribute to the handbook too, it uses *Sphinx* to generate the final handbook at *Read the Docs*.
+---: | :---
+
 :checkered_flag: | The [[TODO]] page has a list of pending work items. See [[About this Wiki…|AboutThisWiki]] for more information on how you can contribute, and the structure of this wiki (i.e. where to put things).
 ---: | :---
 
