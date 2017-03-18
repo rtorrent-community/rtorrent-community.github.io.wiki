@@ -1,6 +1,9 @@
 # Welcome to the rTorrent Community GitHub wiki!
 
-:busts_in_silhouette: :pencil: | This wiki is editable by any GitHub user, and thus the often-expressed wish for a complete and current reference depends on *YOU*. See [Mastering Wikis](https://guides.github.com/features/wikis/) and [Mastering Markdown](https://guides.github.com/features/mastering-markdown/), it's *NOT* :rocket: science. :wink: <br /><br /> The [[TODO]] page has a list of pending work items. See [[About this Wiki…|AboutThisWiki]] for more information on how you can contribute, and the structure of this wiki (i.e. where to put things).
+:busts_in_silhouette: | This wiki is editable by any GitHub user, and thus the often-expressed wish for a complete and current reference depends on *YOU*. See [Mastering Wikis](https://guides.github.com/features/wikis/) and [Mastering Markdown](https://guides.github.com/features/mastering-markdown/), it's *NOT* :rocket: science. :wink:
+---: | :---
+
+:checkered_flag: | The [[TODO]] page has a list of pending work items. See [[About this Wiki…|AboutThisWiki]] for more information on how you can contribute, and the structure of this wiki (i.e. where to put things).
 ---: | :---
 
 :copyright: | The content in this repository and associated wiki is licensed [CC-BY-SA-4.0](https://creativecommons.org/licenses/by-sa/4.0/). By contributing, you grant this project and its members the right to publish your contribution under the terms of that license.
