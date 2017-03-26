@@ -5,8 +5,8 @@ The [unofficial help & support channel for rTorrent](irc://irc.freenode.net/rtor
 
 ## Most Useful Pages & Web Links
 
+ * The [rTorrent Handbook](https://rtorrent-docs.readthedocs.io/)
  * [[RtorrentTroubleShooting]], including **[How to ask questions!](RtorrentTroubleShooting#report)**
- * [[ConfigurationCookbook]] and [[RtorrentCommonTasks]]
  * Arch Linux [rTorrent wiki page](https://wiki.archlinux.org/index.php/RTorrent)
  * Also see the sidebar
 
