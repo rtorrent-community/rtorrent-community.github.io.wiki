@@ -22,4 +22,4 @@ See the [[IRC page|RtorrentIrc]] for information on the community chat channel.
 
 ## Configuration Cookbook
 
-* …
+* [[Recipe: Set throttle group based on tracker domain]]
