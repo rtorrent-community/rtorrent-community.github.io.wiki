@@ -16,7 +16,7 @@ Loading a metafile from the prompt with a specific data path
     # DATADIR is the data directory of a multi-file torrent,
     # or holds the data file of single-file one; paths MUST
     # be absolute
-    rtxmlrpc -q load.normal '' $PWD/‹DATA›.torrent \
+    rtxmlrpc -q load.verbose '' "$PWD/‹DATA›.torrent" \
         "d.directory_base.set=\"‹DATADIR›\"" "d.custom1.set=‹LABEL›"
 
 ## Configuration
