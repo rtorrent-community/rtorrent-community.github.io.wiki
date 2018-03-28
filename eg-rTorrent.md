@@ -22,6 +22,13 @@ Loading torrents (metafiles)
 **TODO**
 
 
+### Errors & Warnings
+
+A tracker returns a HTTP 5xx status page, or a similar HTML response
+
+    Tracker: [Could not parse bencoded data]
+
+
 ## Command Line
 Update this example page
 
