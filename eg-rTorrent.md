@@ -3,6 +3,7 @@
 ## Command Line
 Calling rTorrent with typical options
 
+    # Disable any legacy commands, and use an alternative config file
     rtorrent -D -K -n -o import=~/rtorent/rtorrent.rc
 
 Loading a metafile from the prompt with a specific data path
