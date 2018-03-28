@@ -21,3 +21,5 @@ wget -O "$HOME/.config/eg/examples/rtorrent.md" \
 ```
 
 Now call `eg rtorrent`. :tada:
+
+> ![`eg rtorrent` output](https://raw.githubusercontent.com/rtorrent-community/rtorrent-community.github.io/master/docs/_static/img/eg-rtorrent.png)
