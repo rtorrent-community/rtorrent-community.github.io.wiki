@@ -20,7 +20,7 @@ Loading a metafile from the prompt with a specific data path
         "d.directory_base.set=\"‹DATADIR›\"" "d.custom1.set=‹LABEL›"
 
 ## Configuration
-These are typical configuration snippets that are added *after* initial configuration.
+These are typical snippets that are added *after* initial configuration.
 For an initial configuration reference, see below.
 
 Watch directory schedule
