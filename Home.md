@@ -19,6 +19,7 @@ See the [[IRC page|RtorrentIrc]] for information on the community chat channel.
 
 * The [rtorrent-docs](https://github.com/rtorrent-community/rtorrent-docs#rtorrent-docs) project.
 * [[eg rTorrent]] – A page of rTorrent examples for use with [eg](https://github.com/srsudar/eg#eg).
+  * See [[Using the eg rTorrent page]] for instructions.
 
 ## Configuration Cookbook
 
