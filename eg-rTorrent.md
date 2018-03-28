@@ -1,5 +1,27 @@
 # rTorrent
 
+## Terminal Interface
+
+### General key combinations
+
+Loading torrents (metafiles)
+
+    Enter – Load an item in stopped state (`load.normal`)
+    Backspace – Load an item started (`load.start`)
+
+**TODO (more)**
+
+
+### 'downloads' panel
+
+**TODO**
+
+
+### 'info' panels
+
+**TODO**
+
+
 ## Command Line
 Update this example page
 
@@ -18,6 +40,7 @@ Loading a metafile from the prompt with a specific data path
     # be absolute
     rtxmlrpc -q load.verbose '' "$PWD/‹DATA›.torrent" \
         "d.directory_base.set=\"‹DATADIR›\"" "d.custom1.set=‹LABEL›"
+
 
 ## Configuration
 These are typical snippets that are added *after* initial configuration.
