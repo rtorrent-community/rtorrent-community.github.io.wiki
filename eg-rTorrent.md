@@ -1,6 +1,11 @@
 # rTorrent
 
 ## Command Line
+Update this example page
+
+    wget -O "$HOME/.config/eg/examples/rtorrent.md" \
+         "https://raw.githubusercontent.com/wiki/rtorrent-community/rtorrent-community.github.io/eg-rTorrent.md
+
 Calling rTorrent with typical options
 
     # Disable any legacy commands, and use an alternative config file
