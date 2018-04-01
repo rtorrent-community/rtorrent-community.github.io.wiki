@@ -60,6 +60,18 @@ Watch directory schedules
     schedule2 = watch_directory_bar, 21, 10, "load.verbose=~/watch_bar/*.torrent"
     schedule2 = watch_directory_baz, 22, 10, "load.verbose=~/watch_baz/*.torrent,d.directory.set=~/baz/"
 
+Opening a log file
+
+    # log.open_file = "log name", "file path"
+    log.open_file = "log", (cat,/tmp/rtorrent.log.,(system.pid))
+
+Adding logging channels
+
+    # Levels = critical error warn notice info debug
+    # Groups = connection_* dht_* peer_* rpc_* storage_* thread_* tracker_* torrent_*
+    log.add_output = "info", "log"
+    #log.add_output = "tracker_debug", "log"
+
 
 ## Reference Information
  * The rTorrent Wiki: https://github.com/rakshasa/rtorrent/wiki
