@@ -2,6 +2,11 @@
 
 ## Terminal Interface
 
+Also see
+
+    https://github.com/rakshasa/rtorrent/wiki/User-Guide
+
+
 ### General key combinations
 
 Loading torrents (metafiles)
@@ -9,10 +14,29 @@ Loading torrents (metafiles)
     Enter – Load an item in stopped state (`load.normal`)
     Backspace – Load an item started (`load.start`)
 
-**TODO (more)**
+Control start / stopped state
+
+    ^s – Start download item. Runs hash first unless already done.
+    ^d – Stop an active download item, or remove a stopped one.
+    ^k – Stop item and close all files, also set 'ignore commands' flag.
+
+Global throttling
+
+    a/s/d – Increase the upload throttle by 1/5/50 KiB.
+    z/x/c – Decrease the upload throttle by 1/5/50 KiB.
+    A/S/D – Increase the download throttle by 1/5/50 KiB.
+    Z/X/C – Decrease the download throttle by 1/5/50 KiB.
+
+Other general keys
+
+    up/down – Select an item.
+    left – Go back to the previous screen.
+    ^o – Set new download directory on a closed item.
+    ^x – Open a prompt for rTorrent commands.
+    ^q – Exit rTorrent (press twice to skip 'stop' tracker announces).
 
 
-### 'downloads' panel
+### 'downloads' panel ('main' and other views)
 
 **TODO**
 
