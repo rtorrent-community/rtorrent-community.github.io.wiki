@@ -28,6 +28,15 @@ A tracker returns a HTTP 5xx status page, or a similar HTML response
 
     Tracker: [Could not parse bencoded data]
 
+When trying to load corrupt metafiles
+
+    Could not create download, the input is not a valid torrent
+
+Data of an item is changed or removed, after it is marked as complete;
+recover by pressing ^K ^E ^R, then possibly ^S to re-download.
+
+    Download registered as completed, but hash check returned unfinished chunks.
+
 
 ## Command Line
 Update this example page
