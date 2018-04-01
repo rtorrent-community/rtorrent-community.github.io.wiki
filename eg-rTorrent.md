@@ -53,9 +53,12 @@ Loading a metafile from the prompt with a specific data path
 These are typical snippets that are added *after* initial configuration.
 For an initial configuration reference, see below.
 
-Watch directory schedule
+Watch directory schedules
 
-    schedule2 = … TODO
+    # Schedules: UNIQUE name, offset from client start [sec], repeat [sec], "command"
+    schedule2 = watch_directory_foo, 20, 10, "load.start_verbose=~/watch_foo/*.torrent"
+    schedule2 = watch_directory_bar, 21, 10, "load.verbose=~/watch_bar/*.torrent"
+    schedule2 = watch_directory_baz, 22, 10, "load.verbose=~/watch_baz/*.torrent,d.directory.set=~/baz/"
 
 
 ## Reference Information
