@@ -196,4 +196,4 @@ Adding logging channels
    * https://github.com/rakshasa/rtorrent/wiki/CONFIG-Template
    * https://rtorrent-docs.readthedocs.io/en/latest/cookbook.html
    * https://rtorrent-docs.readthedocs.io/en/latest/cmd-ref.html
- * XML-RPC: https://rtorrent-docs.readthedocs.io/en/latest/cmd-ref.html
+ * XML-RPC: https://rtorrent-docs.readthedocs.io/en/latest/scripting.html#xmlrpc-api
