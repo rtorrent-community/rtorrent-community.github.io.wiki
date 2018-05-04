@@ -197,3 +197,4 @@ Adding logging channels
    * https://rtorrent-docs.readthedocs.io/en/latest/cookbook.html
    * https://rtorrent-docs.readthedocs.io/en/latest/cmd-ref.html
  * XML-RPC: https://rtorrent-docs.readthedocs.io/en/latest/scripting.html#xmlrpc-api
+ * This 'eg' page: https://github.com/rtorrent-community/rtorrent-community.github.io/wiki/eg-rTorrent#rtorrent
