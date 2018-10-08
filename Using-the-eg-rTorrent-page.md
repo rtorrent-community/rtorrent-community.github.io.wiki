@@ -12,7 +12,7 @@ squeeze = true
 ```
 * Add this to your `~/.bash_aliases` (and also call it directly once, for your running terminal session): 
 ```sh
-alias eg="command eg --config-file=$HOME/.config/eg/config.ini"
+alias eg="command $HOME/.local/bin/eg --config-file=$HOME/.config/eg/config.ini"
 ```
 * Download the examples page (use the same command for updates): 
 ```sh
